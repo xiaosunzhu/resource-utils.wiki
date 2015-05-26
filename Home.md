@@ -2,4 +2,4 @@ One day, a service got an exception after changing configure and restart, jvm re
 
 Usually, we not write configure file in unicode, but use this tool can compatible with any cases.
 
-For next version, may support xml configure file.
+For next main version, may support xml configure file.
