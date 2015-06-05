@@ -1,0 +1,1 @@
+In version 0.0.5, configs module is support to find config in classpath which is file system path first, if running as a jar(java -jar).
